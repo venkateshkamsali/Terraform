@@ -9,4 +9,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print username
-        run: echo "GitHub user: $GITHUB_ACTOR"
+        run: |
+          echo "GitHub user: $GITHUB_ACTOR"
