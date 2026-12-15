@@ -1,15 +1,12 @@
-name: Print My Name
+name: Print GitHub Username
 
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
+  push:
 
 jobs:
-  print-name:
+  print-username:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Print my name
-        run: echo "Hello, My Name is John!"
+      - name: Print username
+        run: echo "GitHub user: $GITHUB_ACTOR"
